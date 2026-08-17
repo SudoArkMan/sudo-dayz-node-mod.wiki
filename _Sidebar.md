@@ -7,7 +7,6 @@
 - [[Custom Nodes|Custom-Nodes]]
 - [[Engineering Notes|Engineering-Notes]]
 - [[Expansion|Expansion]]
-- [[Images|Images]]
 - [[Interface Layer|Interface-Layer]]
 
 [Repository](https://github.com/SudoArkMan/sudo-dayz-node-mod)
