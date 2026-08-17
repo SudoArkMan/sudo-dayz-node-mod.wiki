@@ -12,6 +12,7 @@ graphs and writes them back byte for byte.
 - [[Custom Nodes|Custom-Nodes]]
 - [[Engineering Notes|Engineering-Notes]]
 - [[Expansion|Expansion]]
+- [[Images|Images]]
 - [[Interface Layer|Interface-Layer]]
 
 The source, the releases and the issue tracker are in the
